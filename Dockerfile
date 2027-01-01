@@ -1,5 +1,5 @@
 # Get latest CA certs & git
-FROM alpine:3.24 AS deps
+FROM alpine:3.25 AS deps
 
 # hadolint ignore=DL3018
 RUN apk --no-cache add ca-certificates git
